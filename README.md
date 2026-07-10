@@ -2,7 +2,7 @@
 
 # Keymaker - ARMA 3 Keybind Explorer (a3_keymaker)
 
-**See every Arma 3 keybinding in one searchable HTML page.** Vanilla, old-style mods, and CBA addons — all together, grouped exactly the way the in-game dialog shows them.
+**See every Arma 3 keybinding in one searchable HTML page.** All together, grouped exactly the way the in-game Controls menu shows them.
 
 - 🔍 **Filter** by category, action name, or keybind
 - 📌 **Build a cheatsheet** by pinning the rows you care about
